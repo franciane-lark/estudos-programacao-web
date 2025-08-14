@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Bob Esponja Quadrado</title>
+  <style>
+    body {
+      background: #87CEEB;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .bob {
+      width: 250px;
+      height: 250px;
+      background: #fdfd5c;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+      position: relative;
+      border: 4px solid #d4c93d;
+    }
+
+    .eye {
+      width: 80px;
+      height: 100px;
+      background: white;
+      border-radius: 50%;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+      position: absolute;
+      top: 40px;
+    }
+
+    .eye.left {
+      left: 30px;
+    }
+
+    .eye.right {
+      right: 30px;
+    }
+
+    .pupil {
+      width: 30px;
+      height: 60px;
+      background: #00BFFF;
+      border-radius: 50%;
+      position: absolute;
+      top: 20px;
+      left: 16px;
+      box-shadow: 0 0 3px rgba(0,0,0,0.3);
+    }
+
+    .mouth {
+      width: 90px;
+      height: 45px;
+      border-bottom: 4px solid #333;
+      position: absolute;
+      bottom: 40px;
+      left: 50%;
+      transform: translateX(-50%);
+      border-radius: 0 0 40px 40px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    }
+
+    .tooth {
+      width: 18px;
+      height: 18px;
+      background: white;
+      position: absolute;
+      bottom: -1px;
+      left: 36px;
+      border-radius: 4px;
+      box-shadow: 0 0 2px rgba(0,0,0,0.2);
+    }
+
+    .freckles {
+      position: absolute;
+      top: 90px;
+      width: 8px;
+      height: 8px;
+      background: #a0522d;
+      border-radius: 50%;
+      box-shadow: 0 0 2px rgba(0,0,0,0.1);
+    }
+
+    .freckles.left {
+      left: 20px;
+    }
+
+    .freckles.right {
+      right: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="bob">
+    <div class="eye left"><div class="pupil"></div></div>
+    <div class="eye right"><div class="pupil"></div></div>
+    <div class="mouth">
+      <div class="tooth"></div>
+    </div>
+    <div class="freckles left"></div>
+    <div class="freckles right"></div>
+  </div>
+</body>
+</html>
